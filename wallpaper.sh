@@ -1,7 +1,6 @@
 #!/bin/bash
 
-wallpaper=$(ls ~/wallpapers/ | dmenu -i)
-wallpaperPath="$HOME/wallpapers/$wallpaper"
+wallpaperPath=$(nsxiv -t -o ~/wallpapers/)
 
 whichScreen=$(echo -e "primary\nsecondary\nboth" | dmenu -i)
 
